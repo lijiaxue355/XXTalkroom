@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:id = "@+id/swy"
+    android:layout_height="match_parent">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:fitsSystemWindows="true"
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#D3CADF"
+        tools:context=".chatroom">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:id = "@+id/lt_first"
+            android:orientation="horizontal"
+            android:background="#D3CADF"
+            app:layout_constraintTop_toTopOf="parent"
+            >
+            <Button
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_gravity="center"
+                android:layout_margin="7dp"
+                android:id = "@+id/backlogin"
+                android:textColor="#000000"
+                android:background="@drawable/back">
+
+            </Button>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:id = "@+id/tv_titleroom"
+                android:text="GGG24级(23)"
+                android:gravity="center"
+                android:textStyle="bold"
+                android:textSize="16dp"
+                >
+
+            </TextView>
+
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recy"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:background="#F3F0F6"
+            app:layout_constraintTop_toBottomOf="@+id/lt_first"
+            app:layout_constraintBottom_toTopOf="@+id/cl_first"
+            >
+
+        </androidx.recyclerview.widget.RecyclerView>
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cl_first"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="5dp"
+            android:background="#D3CADF"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/recy"
+            >
+            <ImageView
+                android:layout_width="25dp"
+                android:layout_height="50dp"
+                android:src="@drawable/say"
+                android:layout_marginLeft="1dp"
+                app:layout_constraintTop_toTopOf="@+id/cl_first"
+                app:layout_constraintLeft_toLeftOf="parent">
+
+            </ImageView>
+
+            <LinearLayout
+                android:layout_width="223dp"
+                android:layout_height="45dp"
+                android:layout_marginLeft="30dp"
+                android:layout_marginTop="5dp"
+                android:background="#ECE8F1"
+                android:id = "@+id/ls"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/cl_first">
+                <EditText
+                    android:id="@+id/et"
+                    android:layout_width="223dp"
+                    android:layout_height="45dp"
+                    android:backgroundTint="#ECE8F1"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="@+id/cl_first">
+
+                </EditText>
+
+            </LinearLayout>
+            <ImageView
+                android:layout_width="25dp"
+                android:layout_height="55dp"
+                android:src="@drawable/smile"
+                app:layout_constraintTop_toTopOf="@+id/cl_first"
+                android:id = "@+id/smile"
+                app:layout_constraintLeft_toRightOf="@+id/ls"
+                android:layout_marginLeft="8dp"
+                >
+
+            </ImageView>
+            <Button
+                android:id="@+id/sents"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:backgroundTint="#B8A9CB"
+                android:text="发送"
+                android:layout_marginLeft="8dp"
+                app:layout_constraintLeft_toRightOf="@+id/smile"
+                app:layout_constraintTop_toTopOf="@+id/cl_first">
+
+            </Button>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.google.android.material.navigation.NavigationView
+        android:layout_width="300dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="end"
+        android:id = "@+id/navidation"
+        android:background="#9D8CA1"
+        app:menu="@menu/menutiem"
+        app:headerLayout="@layout/drawerablelayout"
+        app:itemTextColor="#800080">
+
+    </com.google.android.material.navigation.NavigationView>
+
+</androidx.drawerlayout.widget.DrawerLayout>

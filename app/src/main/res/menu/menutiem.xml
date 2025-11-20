@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:title="退出程序"
+          android:id="@+id/exitapp"/>
+    <item
+        android:title="修改昵称"
+        android:id="@+id/gainame"/>
+    <item
+        android:title="修改头像"
+        android:id="@+id/gaititle"/>
+</menu>
